@@ -30,9 +30,9 @@ main {
     list-style-type: none;
   }
 
-.link_now{
-  text-decoration: none;
-}
+  .link_now {
+    text-decoration: none;
+  }
 
   .header_link {
     font-size: 18px;
@@ -106,22 +106,22 @@ main {
   
   .title_row {
     display: block;
-}
+  }
 
-.row_left {
-    text-align: left;
-    padding-left: 10px;
-}
+  .row_left {
+      text-align: left;
+      padding-left: 10px;
+  }
 
-.row_center {
-    text-align: center;
-    margin-left: -40px; 
-}
+  .row_center {
+      text-align: center;
+      margin-left: -40px; 
+  }
 
-.row_right {
-    text-align: right;
-    padding-right: 80px; 
-}
+  .row_right {
+      text-align: right;
+      padding-right: 80px; 
+  }
 
   
   .cover_description {
