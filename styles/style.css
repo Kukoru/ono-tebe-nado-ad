@@ -3,19 +3,19 @@ main {
     flex-direction: column;
     gap: 183px;
   }
-  
+
   .content_section {
     width: 100%;
     margin: 0 auto;
   }
-  
+
   .header {
     display: grid;
     grid-template-columns: 1.51fr 2fr 1.5fr;
     align-items: center;
     padding: 92px 51px 89px;
   }
-  
+
   .header_links_list {
     display: flex;
     gap: 32px;
@@ -38,39 +38,39 @@ main {
     font-size: 18px;
     white-space: nowrap;
   }
-    
+
   .header_logo {
     display: block;
     justify-self: center;
     align-self: center;
     width: 140px;
   }
-  
+
   .header_logo_image {
     width: 100%;
   }
-  
+
   .address {
     font-style: inherit;
   }
-  
+
   .all_address {
     justify-self: end;
     font-style: inherit;
   }
-  
+
   .address_item {
     display: block;
     font-size: 18px;
     line-height: 1.35;
     text-underline-position: under;
   }
-  
+
   .address_address_text {
     font-size: 18px;
     line-height: 1.35;
   }
-  
+
   .cover {
     position: relative;
     padding: 165px 50px 50px 50px;
@@ -78,7 +78,7 @@ main {
     background-repeat: no-repeat;
     background-size: cover;
   }
-  
+
   .overlay {
     position: absolute;
     top: 0;
@@ -89,7 +89,7 @@ main {
     opacity: 0.6000000238418579;
     background-color: #000000;
   }
-  
+
   .cover_title {
     position: relative;
     z-index: 1;
@@ -103,7 +103,7 @@ main {
     letter-spacing: 30px;
     text-transform: uppercase;
   }
-  
+
   .title_row {
     display: block;
   }
@@ -115,15 +115,14 @@ main {
 
   .row_center {
     text-align: center;
-    margin-left: -40px; 
+    margin-left: -40px;
   }
 
   .row_right {
     text-align: right;
-    padding-right: 80px; 
+    padding-right: 80px;
   }
 
-  
   .cover_description {
     position: relative;
     z-index: 1;
@@ -133,7 +132,7 @@ main {
     gap: 78px;
     padding: 136px 0 0;
   }
-  
+
   .description_text {
     color: #FFF;
     font-size: 22px;
@@ -141,7 +140,7 @@ main {
     text-transform: uppercase;
     word-spacing: 18px;
   }
-  
+
   .bet_button {
     border: 1px #FFF solid;
     padding: 14px 32px;
@@ -154,16 +153,16 @@ main {
     background-color: transparent;
     cursor: pointer;
   }
-  
+
   .bet_button:hover {
     color: #000000;
     background-color: #FFF;
   }
-  
+
   .lots {
     padding: 0 50px;
   }
-  
+
   .lots_heading {
     padding: 0 0 30px 40px;
     font-weight: bold;
@@ -171,24 +170,24 @@ main {
     line-height: 1;
     text-transform: uppercase;
   }
-  
+
   .lots_card_list {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
     list-style: none;
   }
-  
+
   .lost_card_list_item {
     height: 100%;
   }
-  
+
   .card_link {
     display: block;
     height: 100%;
-    text-decoration: none;    
+    text-decoration: none;
   }
-  
+
   .card {
     position: relative;
     display: flex;
@@ -201,19 +200,19 @@ main {
     background-repeat: no-repeat;
     background-size: cover;
   }
-  
+
   .film {
     background-image: url(../images/card-lot-01.jpg);
   }
-  
+
   .book {
     background-image: url(../images/card-lot-02.jpg);
   }
-  
+
   .picture {
     background-image: url(../images/card-lot-03.jpg);
   }
-  
+
   .card_title {
     position: relative;
     z-index: 1;
@@ -224,7 +223,7 @@ main {
     text-transform: uppercase;
     text-decoration: underline;
   }
-  
+
   .card_text {
     position: relative;
     z-index: 1;
@@ -232,7 +231,7 @@ main {
     font-size: 20px;
     line-height: 1.2;
   }
-  
+
   .look_more_link {
     display: block;
     margin: 30px 0 0 40px;
@@ -241,22 +240,22 @@ main {
     text-underline-position: under;
     width: fit-content;
   }
-  
+
   .about {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     column-gap: 24px;
     padding: 0 50px;
   }
-  
+
   .about_column {
     justify-self: center;
   }
-  
+
   .about_column_text {
     grid-column: 2/4;
   }
-  
+
   .about_logo {
     display: flex;
     justify-content: center;
@@ -266,11 +265,11 @@ main {
     border-radius: 50%;
     background-color: #000000;
   }
-  
+
   .about_logo_image {
     width: 148px;
   }
-  
+
   .about_title {
     padding: 100px 0 104px; 
     font-weight: bold;
@@ -278,40 +277,40 @@ main {
     line-height: 1;
     text-transform: uppercase;
   }
-  
+
   .about_text {
     display: flex;
     flex-direction: column;
     gap: 25px;
   }
-  
+
   .about_text p {
     font-size: 20px;
     line-height: normal;
   }
-  
+
   .footer {
     display: flex;
     justify-content: space-between;
     padding: 180px 50px 80px;
   }
-  
+
   .footer_social_icon {
     width: auto;
     height: 48px;
   }
-  
+
   .footer_menu_list {
     text-align: center;
     list-style: none;
   }
-  
+
   .footer_menu_link {
     font-size: 18px;
     line-height: normal;
     text-underline-position: under;
   }
-  
+
   .footer_social_list {
     display: flex;
     gap: 48px;
